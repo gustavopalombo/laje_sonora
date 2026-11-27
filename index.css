@@ -17,6 +17,8 @@
     --fonte-texto: "Archivo", Arial, sans-serif;
 }
 
+
+
 body {
     background-color: var(--concreto);
     color: var(--tinta);
@@ -38,8 +40,7 @@ h1, h2, h3 {
 
 
 .conteudo {
-    max-width: 1200px;
-    width: 100%;
+    width: 1200px;
     margin-inline: auto;
     padding-inline: 32px;
 }
@@ -119,6 +120,7 @@ h1, h2, h3 {
 }
 
 
+
 .botao {
     background-color: var(--tinta);
     color: var(--branco);
@@ -151,11 +153,11 @@ h1, h2, h3 {
     display: flex;
     flex-wrap: wrap;
     gap: 24px;
-    background-color: var(--branco);
-    border: 3px solid var(--tinta);
 }
 
 .card {
+    background-color: var(--branco);
+    border: 3px solid var(--tinta);
     flex: 1 1 340px;
 }
 
@@ -180,7 +182,7 @@ h1, h2, h3 {
 }
 
 .card-texto {
-    padding: 24px;
+    padding: 20px;
 }
 
 .card h3 {
@@ -191,12 +193,11 @@ h1, h2, h3 {
 .card-info {
     margin-top: 20px;
     padding-top: 16px;
-    border-top: 1px solid var(--concreto-escuro);
+    border-top: 2px solid var(--concreto-escuro);
     font-size: 15px;
     font-weight: 600;
     display: flex;
     justify-content: space-between;
-    gap: 12px;
 }
 
 
@@ -208,95 +209,30 @@ h1, h2, h3 {
 
 .passo {
     flex: 1;
-    padding: 24px;
-    background-color: var(--branco);
-    border: 3px solid var(--tinta);
 }
 
 .passo-numero {
     font-family: var(--fonte-cartaz);
     font-size: 48px;
     font-weight: 900;
-    color: var(--caixa-dagua);
 }
 
 .passo h3 {
     font-size: 32px;
-    margin-bottom: 12px;
+    margin-block: 8px 12px;
 }
 
-
+/* RODAPE */
 
 .rodape {
-    margin-top: 96px;
-    padding-block: 48px;
+    margin-top: 120px;
     background-color: var(--tinta);
     color: var(--branco);
+    padding-block: 48px;
 }
 
 .rodape-colunas {
     display: flex;
     justify-content: space-between;
     gap: 32px;
-}
-
-.rodape-colunas h4 {
-    font-family: var(--fonte-cartaz);
-    font-size: 24px;
-    margin-bottom: 12px;
-}
-
-
-
-@media (max-width: 768px) {
-
-    .cartazes {
-        flex-direction: column;
-    }
-
-    .cartaz-principal h1 {
-        font-size: 76px;
-    }
-
-    .cards {
-        flex-direction: column;
-    }
-
-    .passos {
-        flex-direction: column;
-    }
-
-    .rodape-colunas {
-        flex-direction: column;
-    }
-
-    .topo {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .menu {
-        gap: 20px;
-    }
-
-}
-
-@media (max-width: 480px) {
-
-    .conteudo {
-        padding-inline: 16px;
-    }
-
-    .cartaz {
-        padding: 24px;
-    }
-
-    .cartaz-principal h1 {
-        font-size: 58px;
-    }
-
-    .titulo-secao {
-        font-size: 46px;
-    }
-
 }
